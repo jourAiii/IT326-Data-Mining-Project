@@ -1,19 +1,34 @@
-# IT326-Data-Mining-Project
+# Forgetfulness Prediction Using Data Mining
+
+**IT326 – Data Mining | King Saud University**
 
 ## Project Description
-This project applies classification and clustering techniques to an Alzheimer's disease dataset to predict forgetfulness and explore patterns in demographic, health, and lifestyle data. Decision Tree classifiers and K-Means clustering are used alongside data preprocessing, exploratory data analysis, and model evaluation techniques.
-A related research paper on Alzheimer’s disease classification using machine learning is included in the Dataset folder.
+
+This project applies supervised and unsupervised machine learning techniques to an Alzheimer's disease dataset to predict forgetfulness and explore patterns in demographic, health, and lifestyle data.
+
+Decision Tree classification and K-Means clustering are applied alongside exploratory data analysis, data preprocessing, and model evaluation.
+
+A related research paper on Alzheimer's disease classification using machine learning is included in the Dataset folder.
 
 ## Project Motivation
-Alzheimer’s disease is a critical health issue that affects millions of people worldwide. Analyzing medical and lifestyle data can provide valuable insights into the risk factors and early indicators of the disease. This project aims to apply data mining methods learned in the course to gain practical experience and extract meaningful knowledge from real-world data.
+
+Forgetfulness is a cognitive symptom associated with various health and lifestyle factors. This project investigates how data mining techniques can help identify relevant patterns and evaluate the predictive potential of healthcare data.
 
 ## Dataset
-The dataset used in this project was obtained from Kaggle:
-Alzheimer’s Disease Dataset  
-https://www.kaggle.com/datasets/rabieelkharoua/alzheimers-disease-dataset
 
+The dataset was obtained from Kaggle:
 
-## Students
-Jouri Abdullah 
-Hams AlRashid  
-Laura Alraqeeba 
+[Alzheimer's Disease Dataset](https://www.kaggle.com/datasets/rabieelkharoua/alzheimers-disease-dataset)
+
+## Technologies
+
+- Python
+- Pandas & NumPy
+- Scikit-learn
+- Matplotlib
+
+## Contributors
+
+- Jouri Abdullah
+- Hams AlRashid
+- Laura Alraqeeba
