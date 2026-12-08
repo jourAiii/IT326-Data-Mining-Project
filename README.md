@@ -1,7 +1,7 @@
 # IT326-Data-Mining-Project
 
 ## Project Description
-This project focuses on applying data mining techniques, specifically classification and clustering, to a real-world healthcare dataset related to Alzheimer’s disease. The goal is to analyze patient data and identify patterns that can help in understanding factors associated with the disease and predicting diagnosis outcomes.
+This project applies classification and clustering techniques to an Alzheimer's disease dataset to predict forgetfulness and explore patterns in demographic, health, and lifestyle data. Decision Tree classifiers and K-Means clustering are used alongside data preprocessing, exploratory data analysis, and model evaluation techniques.
 A related research paper on Alzheimer’s disease classification using machine learning is included in the Dataset folder.
 
 ## Project Motivation
@@ -14,6 +14,6 @@ https://www.kaggle.com/datasets/rabieelkharoua/alzheimers-disease-dataset
 
 
 ## Students
-Jouri Abdullah 445200329
-Hams AlRashid  445201055
-Laura Alraqeeba 445202378
+Jouri Abdullah 
+Hams AlRashid  
+Laura Alraqeeba 
