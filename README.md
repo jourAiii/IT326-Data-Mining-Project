@@ -1,6 +1,7 @@
 # Forgetfulness Prediction Using Data Mining
 
 **IT326 – Data Mining | King Saud University**
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jourAiii/IT326-Data-Mining-Project/blob/main/Reports/Phase3.ipynb)
 
 ## Project Description
 
